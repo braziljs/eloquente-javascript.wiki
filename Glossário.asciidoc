@@ -17,5 +17,5 @@ Essa página tem como objetivo reunir termos técnicos (ou não) e suas respecti
 
 == Como contribuir?
 
-Se você tem alguma sugestão para melhorar ou adicionar novos termo nessa página, basta abrir uma issue com uma breve descrição e detalhes da atualização. Iremos de forma colaborativa discutir para chegarmos em um consenso e ao final atualizaremos a página com a conclusão.
+Se você tem alguma sugestão para melhorar ou adicionar novos termos nessa página, basta abrir uma issue com uma breve descrição e detalhes da atualização. Iremos de forma colaborativa discutir para chegarmos em um consenso e ao final atualizaremos a página com a conclusão.
 
